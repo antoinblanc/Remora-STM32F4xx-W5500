@@ -1,4 +1,8 @@
-![Logo](/readme_images/logo_sm.jpg)
+
+
+These fixes are now merged upstream (PR #6)
+
+[Logo](/readme_images/logo_sm.jpg)
 # Remora-STM32F4xx-W5500
 Port of Remora to uFlexiNet+FlexiHAL
 
